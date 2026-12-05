@@ -14,7 +14,7 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
 
     expect(compiled.querySelector('app-main-page')).toBeTruthy();
-    expect(compiled.querySelector('h1')?.textContent).toContain('NonDairyQween');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hi, I’m');
     expect(compiled.querySelector('nav a[href="#about"]')?.textContent).toContain('About');
   });
 
