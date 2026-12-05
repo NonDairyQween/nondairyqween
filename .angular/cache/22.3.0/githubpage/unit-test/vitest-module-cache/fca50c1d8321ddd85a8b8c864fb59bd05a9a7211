@@ -1,0 +1,510 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+// src/app/app.spec.ts
+
+// src/app/app.ts
+
+// src/app/main-page.ts
+
+
+var MainPageComponent = class _MainPageComponent {
+	rosyPalette = (0,__vite_ssr_import_3__.signal)(false, ...ngDevMode ? [{ debugName: "rosyPalette" }] : 
+	/* istanbul ignore next */
+	[]);
+	togglePalette() {
+		this.rosyPalette.update((isRosy) => !isRosy);
+	}
+	static ɵfac = function MainPageComponent_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _MainPageComponent)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_4__.ɵɵdefineComponent({
+		type: _MainPageComponent,
+		selectors: [["app-main-page"]],
+		decls: 119,
+		vars: 3,
+		consts: [
+			[1, "page"],
+			[1, "site-header"],
+			[
+				"href",
+				"#home",
+				"aria-label",
+				"NonDairyQween home",
+				1,
+				"wordmark"
+			],
+			["aria-label", "Main navigation"],
+			["href", "#about"],
+			["href", "#work"],
+			["href", "#contact"],
+			[
+				"type",
+				"button",
+				1,
+				"palette-toggle",
+				3,
+				"click"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"toggle-icon"
+			],
+			[
+				"id",
+				"home",
+				"aria-labelledby",
+				"hero-title",
+				1,
+				"hero"
+			],
+			[1, "hero-copy"],
+			[1, "eyebrow"],
+			[1, "eyebrow-dot"],
+			["id", "hero-title"],
+			[1, "hero-intro"],
+			[
+				"href",
+				"#about",
+				1,
+				"text-link"
+			],
+			["aria-hidden", "true"],
+			[
+				"aria-label",
+				"Decorative abstract shapes",
+				"role",
+				"img",
+				1,
+				"hero-art"
+			],
+			[1, "art-sun"],
+			[1, "art-arch"],
+			[1, "art-orbit"],
+			[1, "art-caption"],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"art-sparkle",
+				"sparkle-one"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"art-sparkle",
+				"sparkle-two"
+			],
+			[
+				"id",
+				"about",
+				1,
+				"about",
+				"section-block"
+			],
+			[
+				"id",
+				"work",
+				1,
+				"work",
+				"section-block"
+			],
+			[1, "section-heading"],
+			[1, "section-note"],
+			[1, "interest-grid"],
+			[1, "interest-card"],
+			[1, "card-number"],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"card-mark",
+				"mark-one"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"card-mark",
+				"mark-two"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"card-mark",
+				"mark-three"
+			],
+			[
+				"id",
+				"contact",
+				1,
+				"contact",
+				"section-block"
+			],
+			[
+				"href",
+				"mailto:hello@nondairyqween.com",
+				1,
+				"contact-link"
+			],
+			[1, "site-footer"],
+			[
+				"href",
+				"#home",
+				1,
+				"wordmark"
+			],
+			["href", "#home"]
+		],
+		template: function MainPageComponent_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_4__.ɵɵdomElementStart(0, "div", 0)(1, "header", 1)(2, "a", 2);
+				__vite_ssr_import_4__.ɵɵtext(3, "NDQ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(4, "span");
+				__vite_ssr_import_4__.ɵɵtext(5, ".");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(6, "nav", 3)(7, "a", 4);
+				__vite_ssr_import_4__.ɵɵtext(8, "About");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(9, "a", 5);
+				__vite_ssr_import_4__.ɵɵtext(10, "Selected work");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(11, "a", 6);
+				__vite_ssr_import_4__.ɵɵtext(12, "Contact");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(13, "button", 7);
+				__vite_ssr_import_4__.ɵɵdomListener("click", function MainPageComponent_Template_button_click_13_listener() {
+					return ctx.togglePalette();
+				});
+				__vite_ssr_import_4__.ɵɵdomElementStart(14, "span", 8);
+				__vite_ssr_import_4__.ɵɵtext(15, "◐");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵtext(16);
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(17, "main")(18, "section", 9)(19, "div", 10)(20, "p", 11);
+				__vite_ssr_import_4__.ɵɵdomElement(21, "span", 12);
+				__vite_ssr_import_4__.ɵɵtext(22, " A little corner of the internet");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(23, "h1", 13);
+				__vite_ssr_import_4__.ɵɵtext(24, "Hi, I’m ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(25, "em");
+				__vite_ssr_import_4__.ɵɵtext(26, "NonDairyQween.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(27, "p", 14);
+				__vite_ssr_import_4__.ɵɵtext(28, " Creative thinker, enthusiastic maker, and collector of little things that make life lovely. Welcome to my corner of the internet. ");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(29, "a", 15);
+				__vite_ssr_import_4__.ɵɵtext(30, "A little more about me ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(31, "span", 16);
+				__vite_ssr_import_4__.ɵɵtext(32, "↗");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(33, "div", 17);
+				__vite_ssr_import_4__.ɵɵdomElement(34, "div", 18)(35, "div", 19)(36, "div", 20);
+				__vite_ssr_import_4__.ɵɵdomElementStart(37, "span", 21);
+				__vite_ssr_import_4__.ɵɵtext(38, "making room");
+				__vite_ssr_import_4__.ɵɵdomElement(39, "br");
+				__vite_ssr_import_4__.ɵɵtext(40, "for good things");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(41, "span", 22);
+				__vite_ssr_import_4__.ɵɵtext(42, "✳");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(43, "span", 23);
+				__vite_ssr_import_4__.ɵɵtext(44, "✳");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(45, "section", 24)(46, "p", 11);
+				__vite_ssr_import_4__.ɵɵtext(47, "01 / A bit about me");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(48, "div")(49, "h2");
+				__vite_ssr_import_4__.ɵɵtext(50, "Curious by nature.");
+				__vite_ssr_import_4__.ɵɵdomElement(51, "br");
+				__vite_ssr_import_4__.ɵɵdomElementStart(52, "em");
+				__vite_ssr_import_4__.ɵɵtext(53, "Creative by choice.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(54, "p");
+				__vite_ssr_import_4__.ɵɵtext(55, " I’m happiest when I’m learning something new, making something with my hands, or sharing a good meal with my favorite people. This site is a home for the projects, ideas, and moments I want to remember. ");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(56, "section", 25)(57, "div", 26)(58, "div")(59, "p", 11);
+				__vite_ssr_import_4__.ɵɵtext(60, "02 / Things I’m into");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(61, "h2");
+				__vite_ssr_import_4__.ɵɵtext(62, "A few favorite ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(63, "em");
+				__vite_ssr_import_4__.ɵɵtext(64, "things.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(65, "span", 27);
+				__vite_ssr_import_4__.ɵɵtext(66, "A work in progress, just like me.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(67, "div", 28)(68, "article", 29)(69, "span", 30);
+				__vite_ssr_import_4__.ɵɵtext(70, "01");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(71, "span", 31);
+				__vite_ssr_import_4__.ɵɵtext(72, "✳");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(73, "h3");
+				__vite_ssr_import_4__.ɵɵtext(74, "Making");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(75, "p");
+				__vite_ssr_import_4__.ɵɵtext(76, "Creative projects, little experiments, and learning as I go.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(77, "article", 29)(78, "span", 30);
+				__vite_ssr_import_4__.ɵɵtext(79, "02");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(80, "span", 32);
+				__vite_ssr_import_4__.ɵɵtext(81, "✿");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(82, "h3");
+				__vite_ssr_import_4__.ɵɵtext(83, "Finding");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(84, "p");
+				__vite_ssr_import_4__.ɵɵtext(85, "New places, lovely details, and inspiration in everyday life.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(86, "article", 29)(87, "span", 30);
+				__vite_ssr_import_4__.ɵɵtext(88, "03");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(89, "span", 33);
+				__vite_ssr_import_4__.ɵɵtext(90, "♡");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(91, "h3");
+				__vite_ssr_import_4__.ɵɵtext(92, "Sharing");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(93, "p");
+				__vite_ssr_import_4__.ɵɵtext(94, "Recipes, stories, and the good things worth passing along.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(95, "section", 34)(96, "p", 11);
+				__vite_ssr_import_4__.ɵɵtext(97, "03 / Say hello");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(98, "div")(99, "h2");
+				__vite_ssr_import_4__.ɵɵtext(100, "Have something");
+				__vite_ssr_import_4__.ɵɵdomElement(101, "br");
+				__vite_ssr_import_4__.ɵɵdomElementStart(102, "em");
+				__vite_ssr_import_4__.ɵɵtext(103, "good in mind?");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(104, "p");
+				__vite_ssr_import_4__.ɵɵtext(105, "I’d love to hear from you. Drop me a note and let’s start a conversation.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(106, "a", 35);
+				__vite_ssr_import_4__.ɵɵtext(107, " Get in touch ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(108, "span", 16);
+				__vite_ssr_import_4__.ɵɵtext(109, "↗");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()()()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(110, "footer", 36)(111, "a", 37);
+				__vite_ssr_import_4__.ɵɵtext(112, "NDQ");
+				__vite_ssr_import_4__.ɵɵdomElementStart(113, "span");
+				__vite_ssr_import_4__.ɵɵtext(114, ".");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()();
+				__vite_ssr_import_4__.ɵɵdomElementStart(115, "p");
+				__vite_ssr_import_4__.ɵɵtext(116, "Made with care, wherever I am.");
+				__vite_ssr_import_4__.ɵɵdomElementEnd();
+				__vite_ssr_import_4__.ɵɵdomElementStart(117, "a", 38);
+				__vite_ssr_import_4__.ɵɵtext(118, "Back to top ↑");
+				__vite_ssr_import_4__.ɵɵdomElementEnd()()();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_4__.ɵɵattribute("data-palette", ctx.rosyPalette() ? "rosy" : "earthy");
+				__vite_ssr_import_4__.ɵɵadvance(13);
+				__vite_ssr_import_4__.ɵɵattribute("aria-pressed", ctx.rosyPalette());
+				__vite_ssr_import_4__.ɵɵadvance(3);
+				__vite_ssr_import_4__.ɵɵtextInterpolate1(" ", ctx.rosyPalette() ? "Earthy palette" : "Rosy palette", " ");
+			}
+		},
+		styles: ["\n[_nghost-%COMP%] {\n  display: block;\n  min-height: 100vh;\n}\n.page[_ngcontent-%COMP%] {\n  --%NS%ink: #534426;\n  --%NS%accent: #a75a29;\n  --%NS%soft: #ceae7a;\n  --%NS%paper: #f0e7db;\n  --%NS%card: #f7f1e9;\n  --%NS%line: rgb(83 68 38 / 20%);\n  min-height: 100vh;\n  color: var(--%NS%ink);\n  background: var(--%NS%paper);\n  font-family:\n    \"Avenir Next\",\n    Avenir,\n    \"Segoe UI\",\n    sans-serif;\n  transition: color 220ms ease, background-color 220ms ease;\n}\n.page[data-palette=rosy][_ngcontent-%COMP%] {\n  --%NS%ink: #583b34;\n  --%NS%accent: #a94f4d;\n  --%NS%soft: #ffb284;\n  --%NS%paper: #f5cec7;\n  --%NS%card: #f9ded8;\n  --%NS%line: rgb(88 59 52 / 20%);\n}\na[_ngcontent-%COMP%] {\n  color: inherit;\n  text-decoration: none;\n}\n.site-header[_ngcontent-%COMP%], \n.site-footer[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 1.5rem clamp(1.5rem, 7vw, 7rem);\n}\n.site-header[_ngcontent-%COMP%] {\n  border-bottom: 1px solid var(--%NS%line);\n}\n.wordmark[_ngcontent-%COMP%] {\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.45rem;\n  font-weight: 700;\n  letter-spacing: -0.08em;\n}\n.wordmark[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n  color: var(--%NS%accent);\n}\nnav[_ngcontent-%COMP%] {\n  display: flex;\n  gap: clamp(1rem, 3vw, 2.5rem);\n  font-size: 0.82rem;\n}\nnav[_ngcontent-%COMP%]   a[_ngcontent-%COMP%], \n.site-footer[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:last-child {\n  transition: color 160ms ease;\n}\nnav[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:hover, \n.site-footer[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:last-child:hover {\n  color: var(--%NS%accent);\n}\n.palette-toggle[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  min-height: 2.75rem;\n  padding: 0.55rem 0.9rem;\n  border: 1px solid var(--%NS%line);\n  border-radius: 999px;\n  color: var(--%NS%ink);\n  background: transparent;\n  font: inherit;\n  font-size: 0.78rem;\n  cursor: pointer;\n  transition: background-color 160ms ease, border-color 160ms ease;\n}\n.palette-toggle[_ngcontent-%COMP%]:hover {\n  border-color: var(--%NS%accent);\n  background: var(--%NS%card);\n}\n.toggle-icon[_ngcontent-%COMP%] {\n  color: var(--%NS%accent);\n  font-size: 1rem;\n}\n.hero[_ngcontent-%COMP%], \n.section-block[_ngcontent-%COMP%] {\n  width: min(100% - 3rem, 1120px);\n  margin-inline: auto;\n}\n.hero[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1.1fr 0.9fr;\n  align-items: center;\n  gap: 4rem;\n  min-height: 590px;\n  padding-block: 5rem;\n}\n.eyebrow[_ngcontent-%COMP%] {\n  margin: 0 0 1.5rem;\n  color: var(--%NS%accent);\n  font-size: 0.7rem;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n  text-transform: uppercase;\n}\n.hero-copy[_ngcontent-%COMP%]   .eyebrow[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 0.55rem;\n}\n.eyebrow-dot[_ngcontent-%COMP%] {\n  width: 0.45rem;\n  height: 0.45rem;\n  border-radius: 50%;\n  background: var(--%NS%accent);\n}\nh1[_ngcontent-%COMP%], \nh2[_ngcontent-%COMP%], \nh3[_ngcontent-%COMP%], \np[_ngcontent-%COMP%] {\n  margin-top: 0;\n}\nh1[_ngcontent-%COMP%], \nh2[_ngcontent-%COMP%] {\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-weight: 400;\n  letter-spacing: -0.045em;\n}\nh1[_ngcontent-%COMP%] {\n  max-width: 650px;\n  margin-bottom: 1.5rem;\n  font-size: clamp(3.2rem, 6.8vw, 6.1rem);\n  line-height: 0.98;\n}\nh1[_ngcontent-%COMP%]   em[_ngcontent-%COMP%], \nh2[_ngcontent-%COMP%]   em[_ngcontent-%COMP%] {\n  color: var(--%NS%accent);\n  font-weight: 400;\n}\n.hero-intro[_ngcontent-%COMP%] {\n  max-width: 430px;\n  margin-bottom: 2rem;\n  color: color-mix(in srgb, var(--%NS%ink) 76%, transparent);\n  font-size: 1rem;\n  line-height: 1.8;\n}\n.text-link[_ngcontent-%COMP%], \n.contact-link[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.75rem;\n  padding-bottom: 0.4rem;\n  border-bottom: 1px solid var(--%NS%accent);\n  color: var(--%NS%accent);\n  font-size: 0.85rem;\n  font-weight: 600;\n}\n.text-link[_ngcontent-%COMP%]   span[_ngcontent-%COMP%], \n.contact-link[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n  transition: transform 160ms ease;\n}\n.text-link[_ngcontent-%COMP%]:hover   span[_ngcontent-%COMP%], \n.contact-link[_ngcontent-%COMP%]:hover   span[_ngcontent-%COMP%] {\n  transform: translate(3px, -3px);\n}\n.hero-art[_ngcontent-%COMP%] {\n  position: relative;\n  display: grid;\n  min-height: 400px;\n  place-items: center;\n  overflow: hidden;\n  border-radius: 48% 48% 46% 46%/44% 44% 56% 56%;\n  background: var(--%NS%soft);\n}\n.art-sun[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 12%;\n  right: 15%;\n  width: 5rem;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--%NS%paper);\n}\n.art-arch[_ngcontent-%COMP%] {\n  position: absolute;\n  bottom: -17%;\n  left: 20%;\n  width: 60%;\n  height: 78%;\n  border: 2px solid var(--%NS%ink);\n  border-bottom: 0;\n  border-radius: 50% 50% 0 0;\n  background: var(--%NS%accent);\n}\n.art-orbit[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 23%;\n  left: 15%;\n  width: 70%;\n  height: 55%;\n  border: 1px solid var(--%NS%ink);\n  border-radius: 50%;\n  transform: rotate(-32deg);\n}\n.art-caption[_ngcontent-%COMP%] {\n  z-index: 1;\n  align-self: end;\n  margin-bottom: 12%;\n  color: var(--%NS%paper);\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.3rem;\n  font-style: italic;\n  line-height: 1.2;\n  text-align: center;\n}\n.art-sparkle[_ngcontent-%COMP%] {\n  position: absolute;\n  z-index: 2;\n  color: var(--%NS%ink);\n}\n.sparkle-one[_ngcontent-%COMP%] {\n  top: 29%;\n  left: 27%;\n  font-size: 1.5rem;\n}\n.sparkle-two[_ngcontent-%COMP%] {\n  right: 21%;\n  bottom: 24%;\n  font-size: 1rem;\n}\n.section-block[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 0.7fr 1.3fr;\n  gap: 3rem;\n  padding-block: 5.5rem;\n  border-top: 1px solid var(--%NS%line);\n}\n.section-block[_ngcontent-%COMP%]    > .eyebrow[_ngcontent-%COMP%] {\n  padding-top: 0.6rem;\n}\nh2[_ngcontent-%COMP%] {\n  margin-bottom: 1.25rem;\n  font-size: clamp(2.4rem, 4vw, 3.8rem);\n  line-height: 1.06;\n}\n.about[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > p[_ngcontent-%COMP%], \n.contact[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > p[_ngcontent-%COMP%] {\n  max-width: 580px;\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--%NS%ink) 76%, transparent);\n  line-height: 1.85;\n}\n.work[_ngcontent-%COMP%] {\n  display: block;\n}\n.section-heading[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: end;\n  justify-content: space-between;\n  gap: 2rem;\n  margin-bottom: 2.25rem;\n}\n.section-heading[_ngcontent-%COMP%]   .eyebrow[_ngcontent-%COMP%] {\n  margin-bottom: 1rem;\n}\n.section-heading[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  margin-bottom: 0;\n}\n.section-note[_ngcontent-%COMP%] {\n  padding-bottom: 0.5rem;\n  color: color-mix(in srgb, var(--%NS%ink) 70%, transparent);\n  font-size: 0.8rem;\n}\n.interest-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n.interest-card[_ngcontent-%COMP%] {\n  position: relative;\n  min-height: 220px;\n  padding: 1.5rem;\n  border: 1px solid var(--%NS%line);\n  border-radius: 4px;\n  background: var(--%NS%card);\n}\n.card-number[_ngcontent-%COMP%] {\n  color: var(--%NS%accent);\n  font-size: 0.7rem;\n  letter-spacing: 0.1em;\n}\n.card-mark[_ngcontent-%COMP%] {\n  display: block;\n  margin-block: 1.2rem 0.8rem;\n  color: var(--%NS%accent);\n  font-size: 1.4rem;\n}\n.mark-two[_ngcontent-%COMP%] {\n  color: var(--%NS%ink);\n}\n.mark-three[_ngcontent-%COMP%] {\n  color: var(--%NS%accent);\n  font-size: 1.7rem;\n}\n.interest-card[_ngcontent-%COMP%]   h3[_ngcontent-%COMP%] {\n  margin-bottom: 0.5rem;\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.45rem;\n  font-weight: 400;\n}\n.interest-card[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  max-width: 240px;\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--%NS%ink) 76%, transparent);\n  font-size: 0.85rem;\n  line-height: 1.65;\n}\n.contact[_ngcontent-%COMP%] {\n  padding-bottom: 6rem;\n}\n.contact-link[_ngcontent-%COMP%] {\n  margin-top: 1.5rem;\n}\n.site-footer[_ngcontent-%COMP%] {\n  border-top: 1px solid var(--%NS%line);\n  font-size: 0.75rem;\n}\n.site-footer[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--%NS%ink) 70%, transparent);\n}\n@media (max-width: 760px) {\n  .site-header[_ngcontent-%COMP%] {\n    flex-wrap: wrap;\n    gap: 1rem;\n  }\n  nav[_ngcontent-%COMP%] {\n    order: 1;\n    width: 100%;\n    justify-content: space-between;\n    padding-top: 0.5rem;\n  }\n  .hero[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    gap: 2.5rem;\n    min-height: auto;\n    padding-block: 4rem;\n  }\n  .hero-art[_ngcontent-%COMP%] {\n    width: min(100%, 430px);\n    min-height: 350px;\n    margin-inline: auto;\n  }\n  .section-block[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    gap: 1rem;\n    padding-block: 4rem;\n  }\n  .interest-grid[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n  .interest-card[_ngcontent-%COMP%] {\n    min-height: 190px;\n  }\n  .section-heading[_ngcontent-%COMP%] {\n    align-items: start;\n    flex-direction: column;\n    gap: 1rem;\n  }\n}\n@media (max-width: 440px) {\n  .site-header[_ngcontent-%COMP%], \n   .site-footer[_ngcontent-%COMP%] {\n    padding-inline: 1.25rem;\n  }\n  .palette-toggle[_ngcontent-%COMP%] {\n    padding-inline: 0.7rem;\n    font-size: 0.72rem;\n  }\n  .hero[_ngcontent-%COMP%], \n   .section-block[_ngcontent-%COMP%] {\n    width: min(100% - 2.5rem, 1120px);\n  }\n  h1[_ngcontent-%COMP%] {\n    font-size: 3.2rem;\n  }\n  .site-footer[_ngcontent-%COMP%] {\n    flex-wrap: wrap;\n    gap: 1rem;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  *[_ngcontent-%COMP%], \n   *[_ngcontent-%COMP%]::before, \n   *[_ngcontent-%COMP%]::after {\n    scroll-behavior: auto !important;\n    transition-duration: 0.01ms !important;\n  }\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_4__.ɵsetClassMetadata(MainPageComponent, [{
+		type: __vite_ssr_import_3__.Component,
+		args: [{
+			selector: "app-main-page",
+			template: `<div class="page" [attr.data-palette]="rosyPalette() ? 'rosy' : 'earthy'">\r
+  <header class="site-header">\r
+    <a class="wordmark" href="#home" aria-label="NonDairyQween home">NDQ<span>.</span></a>\r
+    <nav aria-label="Main navigation">\r
+      <a href="#about">About</a>\r
+      <a href="#work">Selected work</a>\r
+      <a href="#contact">Contact</a>\r
+    </nav>\r
+    <button\r
+      class="palette-toggle"\r
+      type="button"\r
+      [attr.aria-pressed]="rosyPalette()"\r
+      (click)="togglePalette()"\r
+    >\r
+      <span class="toggle-icon" aria-hidden="true">\u25D0</span>\r
+      {{ rosyPalette() ? 'Earthy palette' : 'Rosy palette' }}\r
+    </button>\r
+  </header>\r
+\r
+  <main>\r
+    <section class="hero" id="home" aria-labelledby="hero-title">\r
+      <div class="hero-copy">\r
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A little corner of the internet</p>\r
+        <h1 id="hero-title">Hi, I\u2019m <em>NonDairyQween.</em></h1>\r
+        <p class="hero-intro">\r
+          Creative thinker, enthusiastic maker, and collector of little things that make life lovely.\r
+          Welcome to my corner of the internet.\r
+        </p>\r
+        <a class="text-link" href="#about">A little more about me <span aria-hidden="true">\u2197</span></a>\r
+      </div>\r
+      <div class="hero-art" aria-label="Decorative abstract shapes" role="img">\r
+        <div class="art-sun"></div>\r
+        <div class="art-arch"></div>\r
+        <div class="art-orbit"></div>\r
+        <span class="art-caption">making room<br />for good things</span>\r
+        <span class="art-sparkle sparkle-one" aria-hidden="true">\u2733</span>\r
+        <span class="art-sparkle sparkle-two" aria-hidden="true">\u2733</span>\r
+      </div>\r
+    </section>\r
+\r
+    <section class="about section-block" id="about">\r
+      <p class="eyebrow">01 / A bit about me</p>\r
+      <div>\r
+        <h2>Curious by nature.<br /><em>Creative by choice.</em></h2>\r
+        <p>\r
+          I\u2019m happiest when I\u2019m learning something new, making something with my hands, or sharing\r
+          a good meal with my favorite people. This site is a home for the projects, ideas, and\r
+          moments I want to remember.\r
+        </p>\r
+      </div>\r
+    </section>\r
+\r
+    <section class="work section-block" id="work">\r
+      <div class="section-heading">\r
+        <div>\r
+          <p class="eyebrow">02 / Things I\u2019m into</p>\r
+          <h2>A few favorite <em>things.</em></h2>\r
+        </div>\r
+        <span class="section-note">A work in progress, just like me.</span>\r
+      </div>\r
+      <div class="interest-grid">\r
+        <article class="interest-card">\r
+          <span class="card-number">01</span>\r
+          <span class="card-mark mark-one" aria-hidden="true">\u2733</span>\r
+          <h3>Making</h3>\r
+          <p>Creative projects, little experiments, and learning as I go.</p>\r
+        </article>\r
+        <article class="interest-card">\r
+          <span class="card-number">02</span>\r
+          <span class="card-mark mark-two" aria-hidden="true">\u273F</span>\r
+          <h3>Finding</h3>\r
+          <p>New places, lovely details, and inspiration in everyday life.</p>\r
+        </article>\r
+        <article class="interest-card">\r
+          <span class="card-number">03</span>\r
+          <span class="card-mark mark-three" aria-hidden="true">\u2661</span>\r
+          <h3>Sharing</h3>\r
+          <p>Recipes, stories, and the good things worth passing along.</p>\r
+        </article>\r
+      </div>\r
+    </section>\r
+\r
+    <section class="contact section-block" id="contact">\r
+      <p class="eyebrow">03 / Say hello</p>\r
+      <div>\r
+        <h2>Have something<br /><em>good in mind?</em></h2>\r
+        <p>I\u2019d love to hear from you. Drop me a note and let\u2019s start a conversation.</p>\r
+        <a class="contact-link" href="mailto:hello@nondairyqween.com">\r
+          Get in touch <span aria-hidden="true">\u2197</span>\r
+        </a>\r
+      </div>\r
+    </section>\r
+  </main>\r
+\r
+  <footer class="site-footer">\r
+    <a class="wordmark" href="#home">NDQ<span>.</span></a>\r
+    <p>Made with care, wherever I am.</p>\r
+    <a href="#home">Back to top \u2191</a>\r
+  </footer>\r
+</div>\r
+`,
+			styles: ["/* src/app/main-page.scss */\n:host {\n  display: block;\n  min-height: 100vh;\n}\n.page {\n  --ink: #534426;\n  --accent: #a75a29;\n  --soft: #ceae7a;\n  --paper: #f0e7db;\n  --card: #f7f1e9;\n  --line: rgb(83 68 38 / 20%);\n  min-height: 100vh;\n  color: var(--ink);\n  background: var(--paper);\n  font-family:\n    \"Avenir Next\",\n    Avenir,\n    \"Segoe UI\",\n    sans-serif;\n  transition: color 220ms ease, background-color 220ms ease;\n}\n.page[data-palette=rosy] {\n  --ink: #583b34;\n  --accent: #a94f4d;\n  --soft: #ffb284;\n  --paper: #f5cec7;\n  --card: #f9ded8;\n  --line: rgb(88 59 52 / 20%);\n}\na {\n  color: inherit;\n  text-decoration: none;\n}\n.site-header,\n.site-footer {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 1.5rem clamp(1.5rem, 7vw, 7rem);\n}\n.site-header {\n  border-bottom: 1px solid var(--line);\n}\n.wordmark {\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.45rem;\n  font-weight: 700;\n  letter-spacing: -0.08em;\n}\n.wordmark span {\n  color: var(--accent);\n}\nnav {\n  display: flex;\n  gap: clamp(1rem, 3vw, 2.5rem);\n  font-size: 0.82rem;\n}\nnav a,\n.site-footer a:last-child {\n  transition: color 160ms ease;\n}\nnav a:hover,\n.site-footer a:last-child:hover {\n  color: var(--accent);\n}\n.palette-toggle {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  min-height: 2.75rem;\n  padding: 0.55rem 0.9rem;\n  border: 1px solid var(--line);\n  border-radius: 999px;\n  color: var(--ink);\n  background: transparent;\n  font: inherit;\n  font-size: 0.78rem;\n  cursor: pointer;\n  transition: background-color 160ms ease, border-color 160ms ease;\n}\n.palette-toggle:hover {\n  border-color: var(--accent);\n  background: var(--card);\n}\n.toggle-icon {\n  color: var(--accent);\n  font-size: 1rem;\n}\n.hero,\n.section-block {\n  width: min(100% - 3rem, 1120px);\n  margin-inline: auto;\n}\n.hero {\n  display: grid;\n  grid-template-columns: 1.1fr 0.9fr;\n  align-items: center;\n  gap: 4rem;\n  min-height: 590px;\n  padding-block: 5rem;\n}\n.eyebrow {\n  margin: 0 0 1.5rem;\n  color: var(--accent);\n  font-size: 0.7rem;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n  text-transform: uppercase;\n}\n.hero-copy .eyebrow {\n  display: flex;\n  align-items: center;\n  gap: 0.55rem;\n}\n.eyebrow-dot {\n  width: 0.45rem;\n  height: 0.45rem;\n  border-radius: 50%;\n  background: var(--accent);\n}\nh1,\nh2,\nh3,\np {\n  margin-top: 0;\n}\nh1,\nh2 {\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-weight: 400;\n  letter-spacing: -0.045em;\n}\nh1 {\n  max-width: 650px;\n  margin-bottom: 1.5rem;\n  font-size: clamp(3.2rem, 6.8vw, 6.1rem);\n  line-height: 0.98;\n}\nh1 em,\nh2 em {\n  color: var(--accent);\n  font-weight: 400;\n}\n.hero-intro {\n  max-width: 430px;\n  margin-bottom: 2rem;\n  color: color-mix(in srgb, var(--ink) 76%, transparent);\n  font-size: 1rem;\n  line-height: 1.8;\n}\n.text-link,\n.contact-link {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.75rem;\n  padding-bottom: 0.4rem;\n  border-bottom: 1px solid var(--accent);\n  color: var(--accent);\n  font-size: 0.85rem;\n  font-weight: 600;\n}\n.text-link span,\n.contact-link span {\n  transition: transform 160ms ease;\n}\n.text-link:hover span,\n.contact-link:hover span {\n  transform: translate(3px, -3px);\n}\n.hero-art {\n  position: relative;\n  display: grid;\n  min-height: 400px;\n  place-items: center;\n  overflow: hidden;\n  border-radius: 48% 48% 46% 46%/44% 44% 56% 56%;\n  background: var(--soft);\n}\n.art-sun {\n  position: absolute;\n  top: 12%;\n  right: 15%;\n  width: 5rem;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--paper);\n}\n.art-arch {\n  position: absolute;\n  bottom: -17%;\n  left: 20%;\n  width: 60%;\n  height: 78%;\n  border: 2px solid var(--ink);\n  border-bottom: 0;\n  border-radius: 50% 50% 0 0;\n  background: var(--accent);\n}\n.art-orbit {\n  position: absolute;\n  top: 23%;\n  left: 15%;\n  width: 70%;\n  height: 55%;\n  border: 1px solid var(--ink);\n  border-radius: 50%;\n  transform: rotate(-32deg);\n}\n.art-caption {\n  z-index: 1;\n  align-self: end;\n  margin-bottom: 12%;\n  color: var(--paper);\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.3rem;\n  font-style: italic;\n  line-height: 1.2;\n  text-align: center;\n}\n.art-sparkle {\n  position: absolute;\n  z-index: 2;\n  color: var(--ink);\n}\n.sparkle-one {\n  top: 29%;\n  left: 27%;\n  font-size: 1.5rem;\n}\n.sparkle-two {\n  right: 21%;\n  bottom: 24%;\n  font-size: 1rem;\n}\n.section-block {\n  display: grid;\n  grid-template-columns: 0.7fr 1.3fr;\n  gap: 3rem;\n  padding-block: 5.5rem;\n  border-top: 1px solid var(--line);\n}\n.section-block > .eyebrow {\n  padding-top: 0.6rem;\n}\nh2 {\n  margin-bottom: 1.25rem;\n  font-size: clamp(2.4rem, 4vw, 3.8rem);\n  line-height: 1.06;\n}\n.about > div > p,\n.contact > div > p {\n  max-width: 580px;\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--ink) 76%, transparent);\n  line-height: 1.85;\n}\n.work {\n  display: block;\n}\n.section-heading {\n  display: flex;\n  align-items: end;\n  justify-content: space-between;\n  gap: 2rem;\n  margin-bottom: 2.25rem;\n}\n.section-heading .eyebrow {\n  margin-bottom: 1rem;\n}\n.section-heading h2 {\n  margin-bottom: 0;\n}\n.section-note {\n  padding-bottom: 0.5rem;\n  color: color-mix(in srgb, var(--ink) 70%, transparent);\n  font-size: 0.8rem;\n}\n.interest-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n.interest-card {\n  position: relative;\n  min-height: 220px;\n  padding: 1.5rem;\n  border: 1px solid var(--line);\n  border-radius: 4px;\n  background: var(--card);\n}\n.card-number {\n  color: var(--accent);\n  font-size: 0.7rem;\n  letter-spacing: 0.1em;\n}\n.card-mark {\n  display: block;\n  margin-block: 1.2rem 0.8rem;\n  color: var(--accent);\n  font-size: 1.4rem;\n}\n.mark-two {\n  color: var(--ink);\n}\n.mark-three {\n  color: var(--accent);\n  font-size: 1.7rem;\n}\n.interest-card h3 {\n  margin-bottom: 0.5rem;\n  font-family:\n    Georgia,\n    \"Times New Roman\",\n    serif;\n  font-size: 1.45rem;\n  font-weight: 400;\n}\n.interest-card p {\n  max-width: 240px;\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--ink) 76%, transparent);\n  font-size: 0.85rem;\n  line-height: 1.65;\n}\n.contact {\n  padding-bottom: 6rem;\n}\n.contact-link {\n  margin-top: 1.5rem;\n}\n.site-footer {\n  border-top: 1px solid var(--line);\n  font-size: 0.75rem;\n}\n.site-footer p {\n  margin-bottom: 0;\n  color: color-mix(in srgb, var(--ink) 70%, transparent);\n}\n@media (max-width: 760px) {\n  .site-header {\n    flex-wrap: wrap;\n    gap: 1rem;\n  }\n  nav {\n    order: 1;\n    width: 100%;\n    justify-content: space-between;\n    padding-top: 0.5rem;\n  }\n  .hero {\n    grid-template-columns: 1fr;\n    gap: 2.5rem;\n    min-height: auto;\n    padding-block: 4rem;\n  }\n  .hero-art {\n    width: min(100%, 430px);\n    min-height: 350px;\n    margin-inline: auto;\n  }\n  .section-block {\n    grid-template-columns: 1fr;\n    gap: 1rem;\n    padding-block: 4rem;\n  }\n  .interest-grid {\n    grid-template-columns: 1fr;\n  }\n  .interest-card {\n    min-height: 190px;\n  }\n  .section-heading {\n    align-items: start;\n    flex-direction: column;\n    gap: 1rem;\n  }\n}\n@media (max-width: 440px) {\n  .site-header,\n  .site-footer {\n    padding-inline: 1.25rem;\n  }\n  .palette-toggle {\n    padding-inline: 0.7rem;\n    font-size: 0.72rem;\n  }\n  .hero,\n  .section-block {\n    width: min(100% - 2.5rem, 1120px);\n  }\n  h1 {\n    font-size: 3.2rem;\n  }\n  .site-footer {\n    flex-wrap: wrap;\n    gap: 1rem;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  *,\n  *::before,\n  *::after {\n    scroll-behavior: auto !important;\n    transition-duration: 0.01ms !important;\n  }\n}\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_4__.ɵsetClassDebugInfo(MainPageComponent, {
+		className: "MainPageComponent",
+		filePath: "src/app/main-page.ts",
+		lineNumber: 8
+	});
+})();
+// src/app/app.ts
+
+var App = class _App {
+	static ɵfac = function App_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _App)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_5__.ɵɵdefineComponent({
+		type: _App,
+		selectors: [["app-root"]],
+		decls: 1,
+		vars: 0,
+		template: function App_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_5__.ɵɵelement(0, "app-main-page");
+			}
+		},
+		dependencies: [MainPageComponent],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.ɵsetClassMetadata(App, [{
+		type: __vite_ssr_import_2__.Component,
+		args: [{
+			imports: [MainPageComponent],
+			selector: "app-root",
+			template: "<app-main-page />\r\n",
+			styles: ["/* src/app/app.scss */\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.ɵsetClassDebugInfo(App, {
+		className: "App",
+		filePath: "src/app/app.ts",
+		lineNumber: 10
+	});
+})();
+// src/app/app.spec.ts
+describe("App", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_1__.TestBed.configureTestingModule({ imports: [App] }).compileComponents();
+	});
+	it("should render the personal landing page", () => {
+		const fixture = __vite_ssr_import_1__.TestBed.createComponent(App);
+		fixture.detectChanges();
+		const compiled = fixture.nativeElement;
+		expect(compiled.querySelector("app-main-page")).toBeTruthy();
+		expect(compiled.querySelector("h1")?.textContent).toContain("NonDairyQween");
+		expect(compiled.querySelector("nav a[href=\"#about\"]")?.textContent).toContain("About");
+	});
+	it("should switch between the two color palettes", () => {
+		const fixture = __vite_ssr_import_1__.TestBed.createComponent(App);
+		fixture.detectChanges();
+		const compiled = fixture.nativeElement;
+		const page = compiled.querySelector(".page");
+		const toggle = compiled.querySelector(".palette-toggle");
+		expect(page?.getAttribute("data-palette")).toBe("earthy");
+		expect(toggle.getAttribute("aria-pressed")).toBe("false");
+		toggle.click();
+		fixture.detectChanges();
+		expect(page?.getAttribute("data-palette")).toBe("rosy");
+		expect(toggle.getAttribute("aria-pressed")).toBe("true");
+		toggle.click();
+		fixture.detectChanges();
+		expect(page?.getAttribute("data-palette")).toBe("earthy");
+	});
+});
+//# debugId=412926ba-53a6-59e9-a1dc-9aff81d30f01
+//# sourceMappingURL=spec-app-app.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL3Ryb3V0L0Rlc2t0b3AvZ2l0aHViUGFnZXMvbm9uZGFpcnlxd2Vlbi9zcmMvYXBwL2FwcC5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5Il0sW10sWyI3IiwiOCIsIjkiXSx7fSwiL2NodW5rLUNHWkJWNkJELmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL3Rlc3RpbmcubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL2NvcmUubWpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275domElementStart","\\u0275\\u0275text","\\u0275\\u0275domElementEnd","\\u0275\\u0275domListener","\\u0275\\u0275domElement","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate1","\\u0275\\u0275element","Component"],"ignoreList":[],"sources":["app.spec.ts","app.ts","main-page.ts","main-page.html","app.html"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\r\nimport { App } from './app';\r\n\r\ndescribe('App', () => {\r\n  beforeEach(async () => {\r\n    await TestBed.configureTestingModule({\r\n      imports: [App],\r\n    }).compileComponents();\r\n  });\r\n\r\n  it('should render the personal landing page', () => {\r\n    const fixture = TestBed.createComponent(App);\r\n    fixture.detectChanges();\r\n    const compiled = fixture.nativeElement as HTMLElement;\r\n\r\n    expect(compiled.querySelector('app-main-page')).toBeTruthy();\r\n    expect(compiled.querySelector('h1')?.textContent).toContain('NonDairyQween');\r\n    expect(compiled.querySelector('nav a[href=\"#about\"]')?.textContent).toContain('About');\r\n  });\r\n\r\n  it('should switch between the two color palettes', () => {\r\n    const fixture = TestBed.createComponent(App);\r\n    fixture.detectChanges();\r\n    const compiled = fixture.nativeElement as HTMLElement;\r\n    const page = compiled.querySelector('.page');\r\n    const toggle = compiled.querySelector('.palette-toggle') as HTMLButtonElement;\r\n\r\n    expect(page?.getAttribute('data-palette')).toBe('earthy');\r\n    expect(toggle.getAttribute('aria-pressed')).toBe('false');\r\n\r\n    toggle.click();\r\n    fixture.detectChanges();\r\n    expect(page?.getAttribute('data-palette')).toBe('rosy');\r\n    expect(toggle.getAttribute('aria-pressed')).toBe('true');\r\n\r\n    toggle.click();\r\n    fixture.detectChanges();\r\n    expect(page?.getAttribute('data-palette')).toBe('earthy');\r\n  });\r\n});\r\n","import { Component } from '@angular/core';\r\nimport { MainPageComponent } from './main-page';\r\n\r\n@Component({\r\n  imports: [MainPageComponent],\r\n  selector: 'app-root',\r\n  styleUrl: './app.scss',\r\n  templateUrl: './app.html',\r\n})\r\nexport class App {}\r\n","import { Component, signal } from '@angular/core';\r\n\r\n@Component({\r\n  selector: 'app-main-page',\r\n  templateUrl: './main-page.html',\r\n  styleUrl: './main-page.scss',\r\n})\r\nexport class MainPageComponent {\r\n  protected readonly rosyPalette = signal(false);\r\n\r\n  protected togglePalette(): void {\r\n    this.rosyPalette.update((isRosy) => !isRosy);\r\n  }\r\n}\r\n","<div class=\"page\" [attr.data-palette]=\"rosyPalette() ? 'rosy' : 'earthy'\">\r\n  <header class=\"site-header\">\r\n    <a class=\"wordmark\" href=\"#home\" aria-label=\"NonDairyQween home\">NDQ<span>.</span></a>\r\n    <nav aria-label=\"Main navigation\">\r\n      <a href=\"#about\">About</a>\r\n      <a href=\"#work\">Selected work</a>\r\n      <a href=\"#contact\">Contact</a>\r\n    </nav>\r\n    <button\r\n      class=\"palette-toggle\"\r\n      type=\"button\"\r\n      [attr.aria-pressed]=\"rosyPalette()\"\r\n      (click)=\"togglePalette()\"\r\n    >\r\n      <span class=\"toggle-icon\" aria-hidden=\"true\">◐</span>\r\n      {{ rosyPalette() ? 'Earthy palette' : 'Rosy palette' }}\r\n    </button>\r\n  </header>\r\n\r\n  <main>\r\n    <section class=\"hero\" id=\"home\" aria-labelledby=\"hero-title\">\r\n      <div class=\"hero-copy\">\r\n        <p class=\"eyebrow\"><span class=\"eyebrow-dot\"></span> A little corner of the internet</p>\r\n        <h1 id=\"hero-title\">Hi, I’m <em>NonDairyQween.</em></h1>\r\n        <p class=\"hero-intro\">\r\n          Creative thinker, enthusiastic maker, and collector of little things that make life lovely.\r\n          Welcome to my corner of the internet.\r\n        </p>\r\n        <a class=\"text-link\" href=\"#about\">A little more about me <span aria-hidden=\"true\">↗</span></a>\r\n      </div>\r\n      <div class=\"hero-art\" aria-label=\"Decorative abstract shapes\" role=\"img\">\r\n        <div class=\"art-sun\"></div>\r\n        <div class=\"art-arch\"></div>\r\n        <div class=\"art-orbit\"></div>\r\n        <span class=\"art-caption\">making room<br />for good things</span>\r\n        <span class=\"art-sparkle sparkle-one\" aria-hidden=\"true\">✳</span>\r\n        <span class=\"art-sparkle sparkle-two\" aria-hidden=\"true\">✳</span>\r\n      </div>\r\n    </section>\r\n\r\n    <section class=\"about section-block\" id=\"about\">\r\n      <p class=\"eyebrow\">01 / A bit about me</p>\r\n      <div>\r\n        <h2>Curious by nature.<br /><em>Creative by choice.</em></h2>\r\n        <p>\r\n          I’m happiest when I’m learning something new, making something with my hands, or sharing\r\n          a good meal with my favorite people. This site is a home for the projects, ideas, and\r\n          moments I want to remember.\r\n        </p>\r\n      </div>\r\n    </section>\r\n\r\n    <section class=\"work section-block\" id=\"work\">\r\n      <div class=\"section-heading\">\r\n        <div>\r\n          <p class=\"eyebrow\">02 / Things I’m into</p>\r\n          <h2>A few favorite <em>things.</em></h2>\r\n        </div>\r\n        <span class=\"section-note\">A work in progress, just like me.</span>\r\n      </div>\r\n      <div class=\"interest-grid\">\r\n        <article class=\"interest-card\">\r\n          <span class=\"card-number\">01</span>\r\n          <span class=\"card-mark mark-one\" aria-hidden=\"true\">✳</span>\r\n          <h3>Making</h3>\r\n          <p>Creative projects, little experiments, and learning as I go.</p>\r\n        </article>\r\n        <article class=\"interest-card\">\r\n          <span class=\"card-number\">02</span>\r\n          <span class=\"card-mark mark-two\" aria-hidden=\"true\">✿</span>\r\n          <h3>Finding</h3>\r\n          <p>New places, lovely details, and inspiration in everyday life.</p>\r\n        </article>\r\n        <article class=\"interest-card\">\r\n          <span class=\"card-number\">03</span>\r\n          <span class=\"card-mark mark-three\" aria-hidden=\"true\">♡</span>\r\n          <h3>Sharing</h3>\r\n          <p>Recipes, stories, and the good things worth passing along.</p>\r\n        </article>\r\n      </div>\r\n    </section>\r\n\r\n    <section class=\"contact section-block\" id=\"contact\">\r\n      <p class=\"eyebrow\">03 / Say hello</p>\r\n      <div>\r\n        <h2>Have something<br /><em>good in mind?</em></h2>\r\n        <p>I’d love to hear from you. Drop me a note and let’s start a conversation.</p>\r\n        <a class=\"contact-link\" href=\"mailto:hello@nondairyqween.com\">\r\n          Get in touch <span aria-hidden=\"true\">↗</span>\r\n        </a>\r\n      </div>\r\n    </section>\r\n  </main>\r\n\r\n  <footer class=\"site-footer\">\r\n    <a class=\"wordmark\" href=\"#home\">NDQ<span>.</span></a>\r\n    <p>Made with care, wherever I am.</p>\r\n    <a href=\"#home\">Back to top ↑</a>\r\n  </footer>\r\n</div>\r\n","<app-main-page />\r\n"],"file":"/src/app/app.spec.ts"}
